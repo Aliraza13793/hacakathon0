@@ -1,0 +1,21 @@
+{
+  "name": "hitl-approval-handler",
+  "version": "1.0.0",
+  "description": "Silver Tier HITL Approval Handler - Human-In-The-Loop for sensitive actions",
+  "type": "module",
+  "main": "hitl_handler.js",
+  "scripts": {
+    "start": "node hitl_handler.js",
+    "check": "node hitl_handler.js check Pending_Approval",
+    "status": "node hitl_handler.js status",
+    "logs": "node hitl_handler.js logs"
+  },
+  "keywords": [
+    "hitl",
+    "approval",
+    "silver-tier",
+    "mcp"
+  ],
+  "author": "",
+  "license": "MIT"
+}

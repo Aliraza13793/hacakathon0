@@ -1,0 +1,25 @@
+2026/02/26-05:00:05.371 4d54 Reusing MANIFEST C:\Users\alira\Desktop\hacakathon\Personal AI-Emp\sessions\wtsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/26-05:00:05.381 4d54 Recovering log #344
+2026/02/26-05:00:05.424 4d54 Reusing old log C:\Users\alira\Desktop\hacakathon\Personal AI-Emp\sessions\wtsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000344.log 
+2026/02/26-05:00:06.541 4a34 Compacting 1@1 + 9@2 files
+2026/02/26-05:00:07.660 4a34 Generated table #347@1: 81602 keys, 2230506 bytes
+2026/02/26-05:00:08.677 4a34 Generated table #348@1: 62897 keys, 2229151 bytes
+2026/02/26-05:00:09.608 4a34 Generated table #349@1: 19216 keys, 2165287 bytes
+2026/02/26-05:00:09.983 4a34 Generated table #350@1: 1215 keys, 2143601 bytes
+2026/02/26-05:00:10.160 4a34 Generated table #351@1: 1129 keys, 2135472 bytes
+2026/02/26-05:00:10.302 4a34 Generated table #352@1: 1202 keys, 2142045 bytes
+2026/02/26-05:00:10.617 4a34 Generated table #353@1: 17930 keys, 2225627 bytes
+2026/02/26-05:00:11.046 4a34 Generated table #354@1: 36125 keys, 2239138 bytes
+2026/02/26-05:00:11.140 4a34 Generated table #355@1: 22574 keys, 597455 bytes
+2026/02/26-05:00:11.140 4a34 Compacted 1@1 + 9@2 files => 18108282 bytes
+2026/02/26-05:00:11.142 4a34 compacted to: files[ 0 0 12 0 0 0 0 ]
+2026/02/26-05:00:11.143 4a34 Delete type=2 #334
+2026/02/26-05:00:11.143 4a34 Delete type=2 #335
+2026/02/26-05:00:11.143 4a34 Delete type=2 #336
+2026/02/26-05:00:11.144 4a34 Delete type=2 #337
+2026/02/26-05:00:11.144 4a34 Delete type=2 #338
+2026/02/26-05:00:11.144 4a34 Delete type=2 #339
+2026/02/26-05:00:11.144 4a34 Delete type=2 #340
+2026/02/26-05:00:11.144 4a34 Delete type=2 #341
+2026/02/26-05:00:11.145 4a34 Delete type=2 #342
+2026/02/26-05:00:11.145 4a34 Delete type=2 #345

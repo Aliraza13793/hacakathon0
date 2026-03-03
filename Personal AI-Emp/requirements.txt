@@ -1,0 +1,13 @@
+# Silver Tier Watchers - Dependencies
+# =====================================
+
+# Gmail Watcher
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# WhatsApp & LinkedIn Watchers
+playwright>=1.40.0
+
+# Common utilities
+python-dotenv>=1.0.0

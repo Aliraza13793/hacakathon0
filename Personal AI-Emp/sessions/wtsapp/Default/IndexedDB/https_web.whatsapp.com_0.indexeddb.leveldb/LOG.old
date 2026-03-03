@@ -1,0 +1,6 @@
+2026/02/26-04:59:34.580 239c Reusing MANIFEST C:\Users\alira\Desktop\hacakathon\Personal AI-Emp\sessions\wtsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/26-04:59:34.581 239c Recovering log #332
+2026/02/26-04:59:35.126 239c Reusing old log C:\Users\alira\Desktop\hacakathon\Personal AI-Emp\sessions\wtsapp\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000332.log 
+2026/02/26-04:59:49.110 239c Level-0 table #345: started
+2026/02/26-04:59:49.367 239c Level-0 table #345: 1162622 bytes OK
+2026/02/26-04:59:49.371 239c Delete type=0 #332
